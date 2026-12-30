@@ -9,6 +9,6 @@ export const SITE_TITLE = "みらい議会＠豊根村";
 export const HERO_IMAGE_PATH = "/images/hero-toyone.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
-  "乙川とあま城、桜を望む豊根村らしい風景のイラスト";
-export const LAST_UPDATED = "2026-12-23";
-export const NEXT_UPDATE = "2026-12-30";
+  "豊根村らしい山並みと川の風景のイラスト";
+export const LAST_UPDATED = "2026-12-30";
+export const NEXT_UPDATE = "2027-01-06";
